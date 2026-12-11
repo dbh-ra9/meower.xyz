@@ -1,0 +1,62 @@
+{
+    "links": [
+        {
+            "name": "Discord server",
+            "href": "https://discord.gg/5Y6ycJS4gu"
+        },
+        {
+            "name": "GitHub",
+            "href": "https://github.com/dbh-ra9"
+        },
+        {
+            "name": "TikTok",
+            "href": "https://tiktok.com/@dbh_ra9"
+        }
+    ],
+    "projects": [
+        {
+            "title": "How I built my own mirrorless camera",
+            "path": "./dynamic/projects/halide/index.md",
+            "tag": "hidden",
+            "professional": "true",
+            "date": 1795803505947
+        }
+    ],
+    "blogs": [
+        {
+            "title": "Recommended used laptops - 2026 edition",
+            "path": "./dynamic/blog/laptops2026/index.md",
+            "tag": "review",
+            "professional": "true",
+            "date": 1779459000000
+        },
+        {
+            "title": "Movie ratings",
+            "path": "./dynamic/blog/movieratings/index.md",
+            "tag": "review",
+            "professional": "false",
+            "date": 1779037860000
+        },
+        {
+            "title": "Why you should NEVER buy a Dell laptop",
+            "path": "./dynamic/blog/fuckdell/index.md",
+            "tag": "rant",
+            "professional": "false",
+            "date": 1767043980000
+        },
+        {
+            "title": "(Short Story) This Hoe Got Roaches in her PS4",
+            "path": "./dynamic/blog/thishoegotroachesinherps4/index.md",
+            "tag": "writing",
+            "professional": "false",
+            "date": 1761170400000
+        },
+        {
+            "title": "iPhone 11 in 2025",
+            "path": "./dynamic/blog/iphone11in2025/index.md",
+            "tag": "review",
+            "professional": "true",
+            "date": 1759860300000
+        }
+    ]
+}
